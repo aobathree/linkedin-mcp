@@ -78,7 +78,7 @@ OpenID Connect（スコープ: `openid profile email`）で取得できるのは
 ## セットアップ
 
 ```bash
-git clone https://github.com/hisakato/linkedin-mcp.git
+git clone https://github.com/aobathree/linkedin-mcp.git
 cd linkedin-mcp
 
 python -m venv .venv
