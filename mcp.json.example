@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "linkedin": {
+      "command": "C:\\path\\to\\linkedin-mcp\\.venv\\Scripts\\python.exe",
+      "args": ["C:\\path\\to\\linkedin-mcp\\mcp_server.py"],
+      "cwd": "C:\\path\\to\\linkedin-mcp"
+    }
+  }
+}
